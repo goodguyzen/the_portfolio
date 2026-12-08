@@ -1,0 +1,134 @@
+/* STUDENT PORTFOLIO WEBSITE
+   External CSS for all four HTML pages.
+   Change the colors below to customize the design. */
+:root {
+    --navy: #00542a;
+    --blue: #007a3d;
+    --gold: #f2c94c;
+    --white: #ffffff;
+    --paper: #ffffff;
+    --soft: #f3f7f3;
+    --text: #1f3225;
+    --muted: #667568;
+    --line: #dde7de;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+.container { width: min(1120px, 90%); margin: 0 auto; }
+.narrow { max-width: 780px; }
+.site-header {
+    background: var(--navy);
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+.nav-wrap {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+.brand { font-size: 17px; font-weight: 800; letter-spacing: 1.5px; }
+.brand span { color: var(--gold); margin-left: 5px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+nav a { color: #e2eee4; padding: 9px 13px; border-radius: 5px; font-size: 14px; }
+nav a:hover, nav a.active { color: white; background: rgba(255,255,255,.13); }
+.hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background: linear-gradient(115deg, rgba(0,84,42,.98), rgba(0,122,61,.88));
+}
+.hero-content { padding-top: 70px; padding-bottom: 80px; }
+.eyebrow { color: var(--gold); font-size: 12px; font-weight: 800; letter-spacing: 2px; margin: 0 0 12px; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.12; margin-bottom: 20px; }
+.hero h1 span { color: var(--gold); }
+.hero-text { color: #eef6ef; max-width: 620px; font-size: 17px; }
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 21px;
+    border-radius: 5px;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 800;
+}
+.button:hover { background: #f7da78; }
+.section { padding: 78px 0; }
+.section h2, .content-section h2 { color: var(--navy); font-size: 32px; line-height: 1.2; margin-bottom: 18px; }
+.section-intro { color: var(--muted); font-size: 17px; }
+.section-soft { background: var(--soft); }
+.member-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 32px; }
+.member-card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 27px;
+    box-shadow: 0 8px 24px rgba(0,84,42,.05);
+}
+.avatar, .profile-avatar {
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: var(--gold);
+    font-weight: 800;
+    border-radius: 50%;
+}
+.avatar { width: 58px; height: 58px; font-size: 19px; margin-bottom: 22px; }
+.card-label { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 7px; }
+.member-card h3 { color: var(--navy); font-size: 22px; margin-bottom: 8px; }
+.member-card p:not(.card-label) { color: var(--muted); font-size: 14px; }
+.text-link { color: var(--blue); font-weight: 800; font-size: 14px; }
+.text-link:hover { color: #003d20; text-decoration: underline; }
+.site-footer { background: #003d20; color: #dce8df; padding: 22px 0; font-size: 13px; }
+.footer-wrap { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+.footer-wrap p { margin: 0; }
+.profile-hero { background: linear-gradient(115deg, var(--navy), var(--blue)); color: white; padding: 55px 0; }
+.profile-heading { display: flex; align-items: center; gap: 27px; }
+.profile-heading h1 { font-size: clamp(34px, 5vw, 52px); margin-bottom: 8px; }
+.profile-heading .hero-text { margin-bottom: 0; }
+.profile-avatar { width: 112px; height: 112px; flex: 0 0 112px; font-size: 34px; border: 3px solid var(--gold); }
+.portfolio-layout { display: grid; grid-template-columns: 230px 1fr; gap: 55px; padding-top: 55px; padding-bottom: 75px; align-items: start; }
+.side-nav { position: sticky; top: 20px; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+.side-nav a { display: block; color: var(--muted); padding: 7px 0; font-size: 13px; border-bottom: 1px solid var(--line); }
+.side-nav a:last-child { border-bottom: 0; }
+.side-nav a:hover { color: var(--blue); }
+.content-section { padding: 0 0 42px; margin: 0 0 40px; border-bottom: 1px solid var(--line); scroll-margin-top: 24px; }
+.content-section p { color: var(--muted); }
+.content-section strong { color: var(--text); }
+.content-section h2 { font-size: 28px; }
+.info-list { background: var(--soft); padding: 17px 20px; border-radius: 7px; margin-top: 20px; }
+.info-list p { margin: 5px 0; }
+.timeline-item { border-left: 3px solid var(--gold); padding: 0 0 18px 18px; margin: 20px 0; }
+.timeline-item h3 { margin: 3px 0; color: var(--navy); }
+.timeline-item p { margin: 0; }
+.timeline-date { color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: 1px; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+.tag-list span { display: inline-block; background: #e5f0e7; color: var(--blue); border-radius: 20px; padding: 7px 13px; font-size: 13px; font-weight: 700; }
+.project-item { padding: 17px 20px; border: 1px solid var(--line); border-radius: 7px; margin: 15px 0; }
+.project-item h3 { color: var(--navy); margin-bottom: 5px; }
+.project-item p { margin-bottom: 0; }
+.page-switch { display: flex; justify-content: space-between; gap: 15px; margin-top: 10px; }
+@media (max-width: 760px) {
+    .nav-wrap { padding: 15px 0; align-items: flex-start; flex-direction: column; gap: 10px; }
+    nav { gap: 3px; }
+    nav a { padding: 7px 9px; font-size: 12px; }
+    .hero { min-height: 400px; }
+    .section { padding: 55px 0; }
+    .member-grid { grid-template-columns: 1fr; }
+    .profile-heading { align-items: flex-start; flex-direction: column; }
+    .portfolio-layout { grid-template-columns: 1fr; gap: 28px; padding-top: 30px; }
+    .side-nav { position: static; }
+    .footer-wrap { flex-direction: column; }
+}
